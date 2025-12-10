@@ -3,7 +3,7 @@
 <summary>🧑‍⚖️ 기술적 의사결정</summary>
 
 - [워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
-- [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-CD-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
+- [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
 
 </details>
 
