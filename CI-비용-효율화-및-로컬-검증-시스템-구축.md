@@ -1,6 +1,6 @@
 > [!TIP]
 > - [Upstream 워크플로우를 채택하면서](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D), CI 비용을 절감하기 위해 개발자 실수를 최소화하는 방안을 마련했습니다.
-> - 좀 더 자세한 내용은 [노션]()에서 확인 가능합니다.
+> - 좀 더 자세한 내용은 [노션](https://determined-stocking-787.notion.site/Husky-lint-staged-2c48d7a2ae9b81d9a6b9e8f7d9661a50)에서 확인 가능합니다.
 
 ## CI 비용 효율화의 필요성
 - 문제: CI 비용은 '총 실행 시간'과 '재실행 횟수'에 따라 증가합니다. `feature` 브랜치에 CI를 적용할 때, 코드 스타일 불일치나 간단한 린트 오류로 인해 CI가 불필요하게 실패하고 재실행되는 횟수를 줄여야 합니다.
