@@ -1,3 +1,7 @@
+
+<img width="1112" height="276" alt="스크린샷 2025-12-11 오후 7 24 24" src="https://github.com/user-attachments/assets/c0b32f60-22d1-4bf2-bb30-0b08f683c0b4" />
+
+
 ## 🧑‍🤝‍🧑 팀원 소개
 
 <div align="center">
