@@ -1,20 +1,16 @@
-## 기술 문서
-<details>
-<summary>🧑‍⚖️ 기술적 의사결정</summary>
-
-- [워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
-- [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
-
-</details>
-
 ## 팀 문화
 - [👥 팀원 소개](https://github.com/boostcampwm2025/web12-boostcamp/wiki#%E2%80%8D%E2%80%8D-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 - [🎯 팀 목표](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
 - [📅 주간 일정](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95)
 - [⚖️ 그라운드 룰](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%ED%99%9C%EB%8F%99-%EA%B7%9C%EC%B9%99)
 
-## 개발
+## 개발 컨벤션
 - [🌿 브랜치 전략](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+
+## 기술 문서
+- 🧑‍⚖️ 기술적 의사결정
+  - [워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
+  - [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
