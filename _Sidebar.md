@@ -17,3 +17,4 @@
 - [📄 기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [📄 설계서](https://determined-stocking-787.notion.site/2cb8d7a2ae9b80019e08f91de902ab86)
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [🏷️ 2주차 데모 자료](https://drive.google.com/file/d/1lIIUmgPP_CMUyl_uLxIscranXcRVgH2M/view)
