@@ -9,6 +9,11 @@
 - [✉️ 커밋](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 기술 문서
+- 📄 프로젝트 설계 문서
+  - [기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+  - [설계 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
+  - [프로토타이핑 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91)
+
 - 🧑‍⚖️ 기술적 의사결정
   - [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
   - [Git merge 전략](https://github.com/boostcampwm2025/web12-plum/wiki/Git-merge-%EC%A0%84%EB%9E%B5)
@@ -17,8 +22,6 @@
   - [워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
 
 ## 아카이브
-- [📄 기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-- [📄 설계 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [🏷️ 1주차 데모 자료](https://plum-nu8vy1g.gamma.site/)
 - [🏷️ 2주차 데모 자료](https://drive.google.com/file/d/1lIIUmgPP_CMUyl_uLxIscranXcRVgH2M/view)
