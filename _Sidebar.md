@@ -1,5 +1,5 @@
 ## 팀 문화
-- [👥 팀원 소개](https://github.com/boostcampwm2025/web12-boostcamp/wiki#%E2%80%8D%E2%80%8D-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+- [👥 팀원 소개](https://github.com/boostcampwm2025/web12-plum/wiki#02-%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [🎯 팀 목표](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%ED%8C%80-%EB%AA%A9%ED%91%9C)
 - [📅 주간 일정](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95)
 - [⚖️ 그라운드 룰](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#-%ED%99%9C%EB%8F%99-%EA%B7%9C%EC%B9%99)
