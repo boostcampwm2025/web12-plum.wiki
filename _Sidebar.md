@@ -23,6 +23,7 @@
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [🧭 시니어 리뷰어와 피드백 보고서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+- [🗺️ 시니어 리뷰어와의 기획 피드백 사전 자료](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%82%AC%EC%A0%84-%EC%9E%90%EB%A3%8C)
+- [🧭 시니어 리뷰어와의 기획 피드백 결과 보고서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B2%B0%EA%B3%BC-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 - [🏷️ 1주차 데모 자료](https://plum-nu8vy1g.gamma.site/)
 - [🏷️ 2주차 데모 자료](https://drive.google.com/file/d/1lIIUmgPP_CMUyl_uLxIscranXcRVgH2M/view)
