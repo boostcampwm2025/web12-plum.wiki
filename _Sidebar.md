@@ -8,22 +8,21 @@
 - [🌿 브랜치 전략](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [✉️ 커밋 컨벤션](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 기술 문서
-- 📄 프로젝트 설계 문서
-  - [기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
-  - [설계 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
-  - [프로토타이핑 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91)
+## 프로젝트 설계 문서
+- [📋 기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [🏗️ 설계 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
+- [🎨 프로토타이핑 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91)
 
-- 🧑‍⚖️ 기술적 의사결정
-  - [CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
-  - [Git merge 전략](https://github.com/boostcampwm2025/web12-plum/wiki/Git-merge-%EC%A0%84%EB%9E%B5)
-  - [MediaPipe 활용 제스처 인식 기능 기술 검증](https://github.com/boostcampwm2025/web12-plum/wiki/MediaPipe-%ED%99%9C%EC%9A%A9-%EC%A0%9C%EC%8A%A4%EC%B2%98-%EC%9D%B8%EC%8B%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%EC%88%A0-%EA%B2%80%EC%A6%9D)
-  - [Monorepo & Turborepo](https://github.com/boostcampwm2025/web12-plum/wiki/Monorepo--&-Turborepo)
-  - [워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
+## 기술적 의사결정
+- [💰 CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
+- [🔀 Git merge 전략](https://github.com/boostcampwm2025/web12-plum/wiki/Git-merge-%EC%A0%84%EB%9E%B5)
+- [✋ MediaPipe 활용 제스처 인식 기능 기술 검증](https://github.com/boostcampwm2025/web12-plum/wiki/MediaPipe-%ED%99%9C%EC%9A%A9-%EC%A0%9C%EC%8A%A4%EC%B2%98-%EC%9D%B8%EC%8B%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%EC%88%A0-%EA%B2%80%EC%A6%9D)
+- [📦 Monorepo & Turborepo](https://github.com/boostcampwm2025/web12-plum/wiki/Monorepo--&-Turborepo)
+- [⚙️ 워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [🗺️ 시니어 리뷰어와의 기획 피드백 사전 자료](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%82%AC%EC%A0%84-%EC%9E%90%EB%A3%8C)
-- [🧭 시니어 리뷰어와의 기획 피드백 결과 보고서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B2%B0%EA%B3%BC-%EB%B3%B4%EA%B3%A0%EC%84%9C)
+- [🗺️ 시니어 피드백 사전 자료](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%82%AC%EC%A0%84-%EC%9E%90%EB%A3%8C)
+- [🧭 시니어 피드백 결과 보고서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EA%B2%B0%EA%B3%BC-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 - [🏷️ 1주차 데모 자료](https://plum-nu8vy1g.gamma.site/)
 - [🏷️ 2주차 데모 자료](https://drive.google.com/file/d/1lIIUmgPP_CMUyl_uLxIscranXcRVgH2M/view)
