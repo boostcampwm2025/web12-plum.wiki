@@ -20,6 +20,9 @@
 - [📦 Monorepo & Turborepo](https://github.com/boostcampwm2025/web12-plum/wiki/Monorepo--&-Turborepo)
 - [⚙️ 워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
 
+## 학습정리
+- [🎥 WebRTC 기본 개념](https://github.com/boostcampwm2025/web12-plum/wiki/WebRTC-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
+
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [🗺️ 시니어 피드백 사전 자료](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8B%9C%EB%8B%88%EC%96%B4-%EB%A6%AC%EB%B7%B0%EC%96%B4%EC%99%80%EC%9D%98-%EA%B8%B0%ED%9A%8D-%ED%94%BC%EB%93%9C%EB%B0%B1-%EC%82%AC%EC%A0%84-%EC%9E%90%EB%A3%8C)
