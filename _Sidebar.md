@@ -23,6 +23,7 @@
 ## 학습정리
 - [🎥 WebRTC 기본 개념](https://github.com/boostcampwm2025/web12-plum/wiki/WebRTC-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 - [🎬 Mediasoup 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [💻 Mediasoup‐client API 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup%E2%80%90client-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
