@@ -7,6 +7,7 @@
 ## 개발 컨벤션
 - [🌿 브랜치 전략](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 - [✉️ 커밋 컨벤션](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📏 네이밍 컨벤션](https://github.com/boostcampwm2025/web12-plum/wiki/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 프로젝트 설계 문서
 - [📋 기획서](https://github.com/boostcampwm2025/web12-plum/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
