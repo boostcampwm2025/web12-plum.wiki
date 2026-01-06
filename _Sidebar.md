@@ -19,12 +19,13 @@
 - [✋ MediaPipe 활용 제스처 인식 기능 기술 검증](https://github.com/boostcampwm2025/web12-plum/wiki/MediaPipe-%ED%99%9C%EC%9A%A9-%EC%A0%9C%EC%8A%A4%EC%B2%98-%EC%9D%B8%EC%8B%9D-%EA%B8%B0%EB%8A%A5-%EA%B8%B0%EC%88%A0-%EA%B2%80%EC%A6%9D)
 - [📦 Monorepo & Turborepo](https://github.com/boostcampwm2025/web12-plum/wiki/Monorepo--&-Turborepo)
 - [⚙️ 워크플로우 비교 및 선택](https://github.com/boostcampwm2025/web12-boostcamp/wiki/%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0-%EB%B9%84%EA%B5%90-%EB%B0%8F-%EC%84%A0%ED%83%9D)
-- [💻 프론트엔드 모니터링 도구 도입](https://github.com/boostcampwm2025/web12-plum/wiki/%F0%9F%92%BB%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC-%EB%8F%84%EC%9E%85)
+- [💻 프론트엔드 모니터링 도구 도입](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC-%EB%8F%84%EC%9E%85)
 
 ## 학습정리
 - [🎥 WebRTC 기본 개념](https://github.com/boostcampwm2025/web12-plum/wiki/WebRTC-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
 - [🎬 Mediasoup 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [💻 Mediasoup‐client API 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup%E2%80%90client-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [💻 Vercel 모니터링 도구 학습](https://github.com/boostcampwm2025/web12-plum/wiki/Vercel-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC)
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
