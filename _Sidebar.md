@@ -29,6 +29,7 @@
 - [🎬 Mediasoup 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [💻 Mediasoup‐client API 가이드](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup%E2%80%90client-API-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [💻 Vercel 모니터링 도구 학습](https://github.com/boostcampwm2025/web12-plum/wiki/Vercel-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC)
+- [💻 Sentry 모니터링 도구 학습](https://github.com/boostcampwm2025/web12-plum/wiki/Sentry-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC)
 - [📛 부하 테스트 도구](https://github.com/boostcampwm2025/web12-plum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8F%84%EA%B5%AC-%EB%A6%AC%EC%84%9C%EC%B9%98)
 
 ## 아카이브
