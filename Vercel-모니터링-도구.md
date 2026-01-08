@@ -42,6 +42,12 @@ createRoot(document.getElementById('root')!).render(
 );
 ```
 
+### 실제 내부 동작
+
+1. 브라우저 내장API(`PerformanceObserver`)를 사용하여 데이터 측정
+2. `SpeedInsights` 컴포넌트에서 WebVitals 이벤트 리스너를 등록하여 측정값을 사용자 세션 단위로 수집
+3. 측정 완료 시점에 `sendBeacon()` 으로 비동기 전
+
 ## Web Analytics
 
 일반적인 분석 도구(GA4 등)와 달리 Vercel Analytics는 **쿠키를 사용하지 않으며**, 사용자 개인 정보를 수집하지 않는 GDPR 준수형 도구입니다.
@@ -83,6 +89,12 @@ createRoot(document.getElementById('root')!).render(
   </StrictMode>,
 );
 ```
+
+### 실제 내부 동작
+
+1. `Analytics` 컴포넌트에서 페이지로드 & 라우트 변경을 감지
+2. pageview, route change (SPA), referrer, user-agent, viewport size 이벤트 감지 (쿠키 없이 동작)
+3. `fetch()` 혹은 `navigator.sendBeacon()` 으로 메시지 전송
 
 ## 참고자료
 
