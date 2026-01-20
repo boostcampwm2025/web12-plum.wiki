@@ -27,7 +27,7 @@
 - [⚙️ Redis Exporter 설정]()
 
 ## 트러블슈팅
-- [📊Loki 로그 수집 실패 트러블슈팅]()
+- [📊Loki 로그 수집 실패 트러블슈팅](https://github.com/boostcampwm2025/web12-plum/wiki/Loki-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-%EC%8B%A4%ED%8C%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#1-%EB%AC%B8%EC%A0%9C-%EB%B0%9C%EA%B2%AC)
 
 
 ## 학습정리
