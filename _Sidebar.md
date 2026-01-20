@@ -24,6 +24,7 @@
 - [📦 tsup 번들러](https://github.com/boostcampwm2025/web12-plum/wiki/tsup-%EB%B2%88%EB%93%A4%EB%9F%AC)
 - [💻 프론트엔드 모니터링 도구 도입](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC-%EB%8F%84%EC%9E%85)
 - [💫 부하 테스트 전략과 구성](https://github.com/boostcampwm2025/web12-plum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5%EA%B3%BC-%EA%B5%AC%EC%84%B1)
+- [⚙️ Redis Exporter 설정]()
 
 ## 트러블슈팅
 - [📊Loki 로그 수집 실패 트러블슈팅]()
