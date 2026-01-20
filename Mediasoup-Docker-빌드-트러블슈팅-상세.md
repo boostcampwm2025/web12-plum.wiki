@@ -417,7 +417,7 @@ Production도 이제 Debian이니까, --prod로 설치해도 prebuilt가 동작�
 
 **Test를 통해서 빌드시간과 이미지의 크기를 비교해서 최적의 방법을 탐색했습니다.**
 
-[**Docker 이미지 빌드 방식 비교 테스트 보고서**](https://www.notion.so/Docker-2ebae64de6ef808b9191da3490f61fbb?pvs=21) 
+[**Docker 이미지 빌드 방식 비교 테스트 보고서**](https://github.com/boostcampwm2025/web12-plum/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B9%8C%EB%93%9C-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C#%EB%AA%A9%EC%A0%81) 
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/3cb0d6f9-280c-4063-beb8-b86a5cade8e5" />
 
