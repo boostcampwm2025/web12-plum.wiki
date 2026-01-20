@@ -20,12 +20,10 @@
 <h1>3. 문제 진단 - Loki API 확인</h1>
 <h3>1. Grafana에서 로그가 안 보임 확인</h3>
 <p><strong>첫 번째 체크</strong>: Grafana 대시보드</p>
-<p>&lt;aside&gt;</p>
 <ul>
 <li>Grafana에서 백엔드 로그 쿼리: <code>{job=&quot;plum-backend&quot;}</code></li>
 <li>결과: <strong>&quot;No data&quot;</strong> 표시</li>
 <li><strong>판단</strong>: ❌ 비정상 - 로그가 표시되어야 함
-&lt;/aside&gt;</li>
 </ul>
 <h3>2. Loki API로 직접 확인 - 로그 데이터 조회</h3>
 <p><strong>두 번째 체크</strong>: Loki API를 직접 호출하여 로그가 실제로 저장되어 있는지 확인</p>
@@ -200,7 +198,6 @@ docker inspect plum-backend-develop-promtail | grep -A 5 &quot;Env&quot;
 </ul>
 
 <p>다시 정리해보자면</p>
-<p>&lt;aside&gt;</p>
 <p><strong>기본값 문법 자체가 Promtail에서 지원되지 않았다</strong></p>
 <ul>
 <li>
@@ -220,7 +217,6 @@ docker inspect plum-backend-develop-promtail | grep -A 5 &quot;Env&quot;
 <p>→ 에러 발생</p>
 </li>
 </ul>
-<p>&lt;/aside&gt;</p>
 <hr>
 <h1>6. 해결 시도 - 설정 파일 수정</h1>
 <h3>1. 근본 원인 해결 - 파일 수정</h3>
