@@ -7,7 +7,7 @@
 발표자는 제스처 인식, 투표, 참여도 통계 등 인터랙션으로 청중 반응을 시각화하고, 청중에게는 자연스러운 표현을 지원합니다.  
 기존의 화상회의 툴이 단순히 **`보는 수업`** 에 머물렀다면, **[ PLUM ]** 은 **`참여하는 수업`** 을 가능하도록 합니다.
 
-<img width="913" height="279" alt="스크린샷 2025-12-11 오후 7 25 19" src="https://github.com/user-attachments/assets/77da59d5-0d4e-4da2-9e22-383430325264" />
+<img width="1800" height="684" alt="image" src="https://github.com/user-attachments/assets/361b9118-ddaa-4575-a64f-59127b1eec62" />
 
 <br />
 
