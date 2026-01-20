@@ -393,7 +393,7 @@ Debian prebuilt:  1분 22초 (82초)
 
 <aside>
 
-<img width="1004" height="832" alt="image" src="https://github.com/user-attachments/assets/0aff2e45-93f0-486a-a0c4-6ddef7e1f99a" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/0aff2e45-93f0-486a-a0c4-6ddef7e1f99a" />
 
 
 **현재 상태의 문제점**
