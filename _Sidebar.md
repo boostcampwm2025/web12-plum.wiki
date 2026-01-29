@@ -31,6 +31,7 @@
 ## 트러블슈팅
 - [📊Loki 로그 수집 실패 트러블슈팅](https://github.com/boostcampwm2025/web12-plum/wiki/Loki-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-%EC%8B%A4%ED%8C%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#1-%EB%AC%B8%EC%A0%9C-%EB%B0%9C%EA%B2%AC)
 - [💻 Mediasoup Docker 빌드 트러블슈팅 상세 기록](https://github.com/boostcampwm2025/web12-plum/wiki/Mediasoup-Docker-%EB%B9%8C%EB%93%9C-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-%EC%83%81%EC%84%B8-%EA%B8%B0%EB%A1%9D#1-%EB%AC%B8%EC%A0%9C-%EB%B0%9C%EA%B2%AC)
+- [Redis 기반 투표 및 Q&A 시스템 설계 개선](https://github.com/boostcampwm2025/web12-plum/wiki/Redis-%EA%B8%B0%EB%B0%98-%ED%88%AC%ED%91%9C-%EB%B0%8F-Q&A-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84-%EA%B0%9C%EC%84%A0)
 
 ## 학습정리
 - [🎥 WebRTC 기본 개념](https://github.com/boostcampwm2025/web12-plum/wiki/WebRTC-%EA%B8%B0%EB%B3%B8-%EA%B0%9C%EB%85%90)
