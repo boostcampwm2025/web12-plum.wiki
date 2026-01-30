@@ -50,3 +50,4 @@
 - [🏷️ 3주차 데모 자료](https://drive.google.com/file/d/1i2Mvjm61QzzArVuLCNHrfyGRL0yz9Sn6/view)
 - [🏷️ 4주차 데모 자료](https://drive.google.com/file/d/1WDhppPAN1Xlc076DPgWTSDTkorcDV-X9/view?)
 - [🏷️ 5주차 데모 자료](https://drive.google.com/file/d/1XGXrQyFMFI4CFB0MHRrAD0x2Uh_Xjtcm/view)
+- [🏷️ 6주차 데모 자료](https://drive.google.com/file/d/1Lgs-mk3iDcMO_LwFJg5PLLOpE_kbJ83Z/view)
