@@ -42,6 +42,7 @@
 - [💻 Vercel 모니터링 도구 학습](https://github.com/boostcampwm2025/web12-plum/wiki/Vercel-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC)
 - [💻 Sentry 모니터링 도구 학습](https://github.com/boostcampwm2025/web12-plum/wiki/Sentry-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EB%8F%84%EA%B5%AC)
 - [📛 부하 테스트 도구](https://github.com/boostcampwm2025/web12-plum/wiki/%EB%B6%80%ED%95%98-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%8F%84%EA%B5%AC-%EB%A6%AC%EC%84%9C%EC%B9%98)
+- [👷 Web Worker API](https://github.com/boostcampwm2025/web12-plum/wiki/Web-Worker-API)
 
 ## 아카이브
 - [💬 스크럼 & 회의록](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-&-%ED%9A%8C%EC%9D%98%EB%A1%9D)
