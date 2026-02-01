@@ -362,36 +362,6 @@ self.onerror = function(error) {
 
 ```
 
-## 9. 디버깅
-
-### Chrome DevTools에서 Worker 디버깅
-
-1. DevTools 열기 (F12)
-2. Sources 탭 → Threads 패널에서 Worker 선택
-3. Breakpoint 설정 및 일반 JavaScript와 동일하게 디버깅 가능
-4. Console에서 Worker 컨텍스트 선택하여 로그 확인
-
-```jsx
-// worker.js
-console.log('Worker 시작됨'); // Worker 컨텍스트의 콘솔에 출력
-debugger; // 브레이크포인트 설정 가능
-```
-
-## 10. 적절한 사용 시점
-
-**Worker 사용이 적합한 경우:**
-
-- 무거운 연산 (암호화, 압축, 이미지/비디오 처리)
-- 대용량 데이터 파싱/변환
-- 복잡한 수학 연산
-- 백그라운드 폴링/동기화
-
-**Worker 사용이 부적합한 경우:**
-
-- 간단한 연산 (Worker 생성/통신 오버헤드가 더 클 수 있음)
-- DOM 조작이 필요한 작업
-- 빈번한 메인-Worker 간 통신이 필요한 경우
-
 ## 참고자료
 - [브라우저 Web Worker 다루기 with 오피스 문서 텍스트 추출 및 암호해제](https://tech.kakao.com/posts/455)
 - [Web Worker API](https://developer.mozilla.org/ko/docs/Web/API/Web_Workers_API)
