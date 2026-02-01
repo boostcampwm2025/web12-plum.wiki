@@ -28,6 +28,7 @@
 - [🗂️ 로컬 개발 환경 설계 사고 과정](https://github.com/boostcampwm2025/web12-plum/wiki/%EB%A1%9C%EC%BB%AC-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EA%B3%84-%EC%82%AC%EA%B3%A0-%EA%B3%BC%EC%A0%95#%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 - [📄 Docker 이미지 빌드 방식 비교 테스트 보고서](https://github.com/boostcampwm2025/web12-plum/wiki/Docker-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B9%8C%EB%93%9C-%EB%B0%A9%EC%8B%9D-%EB%B9%84%EA%B5%90-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%B3%B4%EA%B3%A0%EC%84%9C#%EB%AA%A9%EC%A0%81)
 - [✋ Mediapipe를 활용한 제스처 인식 도입](https://github.com/boostcampwm2025/web12-plum/wiki/Mediapipe%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A0%9C%EC%8A%A4%EC%B2%98-%EC%9D%B8%EC%8B%9D-%EB%8F%84%EC%9E%85)
+- [🖼️ Mediapipe Image Segmenter로 배경 효과 처리하기](https://github.com/boostcampwm2025/web12-plum/wiki/Mediapipe-Image-Segmenter%EB%A1%9C-%EB%B0%B0%EA%B2%BD-%ED%9A%A8%EA%B3%BC-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
 
 ## 트러블슈팅
 - [📊Loki 로그 수집 실패 트러블슈팅](https://github.com/boostcampwm2025/web12-plum/wiki/Loki-%EB%A1%9C%EA%B7%B8-%EC%88%98%EC%A7%91-%EC%8B%A4%ED%8C%A8-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85#1-%EB%AC%B8%EC%A0%9C-%EB%B0%9C%EA%B2%AC)
