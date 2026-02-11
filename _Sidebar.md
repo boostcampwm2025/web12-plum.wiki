@@ -14,6 +14,7 @@
 - [🏗️ 설계 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%84%A4%EA%B3%84-%EB%AC%B8%EC%84%9C)
 - [🎨 프로토타이핑 문서](https://github.com/boostcampwm2025/web12-plum/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9D%B4%ED%95%91)
 - [🧱 아키텍처](https://github.com/boostcampwm2025/web12-plum/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [📑 API 문서 및 이벤트 문서](https://determined-stocking-787.notion.site/API-2e18d7a2ae9b80b7a9dbd90e12b31454)
 
 ## 기술적 의사결정
 - [💰 CI 비용 효율화 및 로컬 검증 시스템 구축](https://github.com/boostcampwm2025/web12-boostcamp/wiki/CI-%EB%B9%84%EC%9A%A9-%ED%9A%A8%EC%9C%A8%ED%99%94-%EB%B0%8F-%EB%A1%9C%EC%BB%AC-%EA%B2%80%EC%A6%9D-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95)
